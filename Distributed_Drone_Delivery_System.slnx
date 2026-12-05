@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Shared.Contracts/Shared.Contracts.csproj" />
+  </Folder>
+  <Folder Name="/src/ControlService/">
+    <Project Path="src/ControlService/ControlService.Api/ControlService.Api.csproj" />
+    <Project Path="src/ControlService/ControlService.Application/ControlService.Application.csproj" />
+    <Project Path="src/ControlService/ControlService.Domain/ControlService.Domain.csproj" />
+    <Project Path="src/ControlService/ControlService.Infrastructure/ControlService.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/src/DroneWorker/">
+    <Project Path="src/DroneWorker/DroneWorker.Application/DroneWorker.Application.csproj" />
+    <Project Path="src/DroneWorker/DroneWorker.Domain/DroneWorker.Domain.csproj" />
+    <Project Path="src/DroneWorker/DroneWorker.Host/DroneWorker.Host.csproj" />
+    <Project Path="src/DroneWorker/DroneWorker.Infrastructure/DroneWorker.Infrastructure.csproj" />
+  </Folder>
+</Solution>

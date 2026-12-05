@@ -1,0 +1,11 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Extensions.Hosting" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DroneWorker.Application\DroneWorker.Application.csproj" />
+    <ProjectReference Include="..\DroneWorker.Infrastructure\DroneWorker.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,9 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Shared.Contracts\Shared.Contracts.csproj" />
+    <ProjectReference Include="..\DroneWorker.Application\DroneWorker.Application.csproj" />
+    <ProjectReference Include="..\DroneWorker.Domain\DroneWorker.Domain.csproj" />
+  </ItemGroup>
+
+</Project>
