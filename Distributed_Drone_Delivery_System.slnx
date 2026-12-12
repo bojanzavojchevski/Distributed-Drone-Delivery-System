@@ -14,4 +14,8 @@
     <Project Path="src/DroneWorker/DroneWorker.Host/DroneWorker.Host.csproj" />
     <Project Path="src/DroneWorker/DroneWorker.Infrastructure/DroneWorker.Infrastructure.csproj" />
   </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ControlService.UnitTests/ControlService.UnitTests.csproj" />
+    <Project Path="tests/DroneWorker.UnitTests/DroneWorker.UnitTests.csproj" />
+  </Folder>
 </Solution>
