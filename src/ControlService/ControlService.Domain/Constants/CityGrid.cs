@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Text;
-
-namespace ControlService.Domain.Constants;
+﻿namespace ControlService.Domain.Constants;
 
 public static class CityGrid
 {
