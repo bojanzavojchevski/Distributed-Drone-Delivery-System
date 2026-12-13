@@ -14,6 +14,11 @@ public class DroneTelemetry
     public DateTimeOffset MeasuredAt { get; private set; }
     public DateTimeOffset ReceivedAt { get; private set; }
 
+
+    private DroneTelemetry()
+    {
+    }
+
     public DroneTelemetry(
         Guid droneId,
         Position position,
