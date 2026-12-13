@@ -16,6 +16,10 @@ public class DeliveryAssignment
     public DateTimeOffset CreatedAt { get; private set; }
     public DateTimeOffset? FinishedAt { get; private set; }
 
+    private DeliveryAssignment()
+    {
+    }
+
     public DeliveryAssignment(
         Guid id,
         Guid deliveryId,

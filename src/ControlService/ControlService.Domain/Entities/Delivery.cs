@@ -16,6 +16,10 @@ public class Delivery
     public DateTimeOffset CreatedAt { get; private set; }
     public DateTimeOffset UpdatedAt { get; private set; }
 
+    private Delivery()
+    {
+    }
+
 
     public Delivery(Guid id, Position pickup, Position destination, DateTimeOffset createdAt)
     {

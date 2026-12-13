@@ -9,6 +9,10 @@ public class Drone
     public DateTimeOffset? LastReadyAt { get; private set; }
     public DateTimeOffset? LastFreshTelemetryAt { get; private set; }
 
+    private Drone()
+    {
+    }
+
     public Drone(Guid id, DateTimeOffset readyAt)
     {
         if (id == Guid.Empty)

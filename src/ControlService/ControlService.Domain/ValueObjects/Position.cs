@@ -4,8 +4,8 @@ namespace ControlService.Domain.ValueObjects;
 
 public readonly record struct Position
 {
-    public int X { get; }
-    public int Y { get; }
+    public int X { get; private init; }
+    public int Y { get; private init; }
 
     public Position(int x, int y)
     {
