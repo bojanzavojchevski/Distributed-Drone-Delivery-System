@@ -426,8 +426,8 @@ public class DatabaseConstraintTests
 
         var results = await Task.WhenAll(firstTask, secondTask);
 
-        Assert.Single(results.Where(result => result));
-        Assert.Single(results.Where(result => !result));
+        Assert.Single(results, result => result);
+        Assert.Single(results, result => !result);
 
         await using var readContext = _fixture.CreateDbContext();
 
