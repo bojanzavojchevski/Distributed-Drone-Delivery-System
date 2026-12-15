@@ -1,4 +1,6 @@
+using ControlService.Api.HostedServices;
 using ControlService.Infrastructure;
+using ControlService.Infrastructure.Messaging;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -11,6 +13,20 @@ var connectionString = builder.Configuration
         "ControlService connection string is missing.");
 
 builder.Services.AddInfrastructure(connectionString);
+
+builder.Services.AddOptions<RabbitMqOptions>()
+    .BindConfiguration(RabbitMqOptions.SectionName)
+    .Validate(options =>
+        !string.IsNullOrWhiteSpace(options.HostName) &&
+        !string.IsNullOrWhiteSpace(options.UserName) &&
+        !string.IsNullOrWhiteSpace(options.Password) &&
+        options.Port is > 0 and <= 65535,
+        "Invalid RabbitMQ configuration.")
+    .ValidateOnStart();
+
+builder.Services.AddSingleton<RabbitMqConnection>();
+
+builder.Services.AddHostedService<RabbitMqConnectionStartup>();
 
 var app = builder.Build();
 
