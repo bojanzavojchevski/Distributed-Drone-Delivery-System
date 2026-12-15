@@ -18,5 +18,6 @@
     <Project Path="tests/ControlService.IntegrationTests/ControlService.IntegrationTests.csproj" Id="818c8493-9bd9-433e-a334-c92fc5e1c4f4" />
     <Project Path="tests/ControlService.UnitTests/ControlService.UnitTests.csproj" />
     <Project Path="tests/DroneWorker.UnitTests/DroneWorker.UnitTests.csproj" />
+    <Project Path="tests/Shared.Contracts.UnitTests/Shared.Contracts.UnitTests.csproj" />
   </Folder>
 </Solution>
