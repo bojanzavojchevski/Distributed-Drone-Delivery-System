@@ -19,6 +19,20 @@ public static class MessagingTopology
         return $"ddd.drone.{droneId:D}.commands";
     }
 
+    public static string GetEventRoutingKey(Guid droneId)
+    {
+        ValidateDroneId(droneId);
+
+        return $"ddd.drone.{droneId:D}.events";
+    }
+
+    public static string GetTelemetryRoutingKey(Guid droneId)
+    {
+        ValidateDroneId(droneId);
+
+        return $"ddd.drone.{droneId:D}.telemetry";
+    }
+
     public static string GetCommandTopic(Guid droneId)
     {
         ValidateDroneId(droneId);

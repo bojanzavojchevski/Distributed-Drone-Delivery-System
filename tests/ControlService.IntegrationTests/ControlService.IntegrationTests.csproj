@@ -16,6 +16,7 @@
 	<ItemGroup>
 		<ProjectReference Include="..\..\src\ControlService\ControlService.Domain\ControlService.Domain.csproj" />
 		<ProjectReference Include="..\..\src\ControlService\ControlService.Infrastructure\ControlService.Infrastructure.csproj" />
+		<ProjectReference Include="..\..\src\DroneWorker\DroneWorker.Infrastructure\DroneWorker.Infrastructure.csproj" />
 	</ItemGroup>
 
 	<ItemGroup>
