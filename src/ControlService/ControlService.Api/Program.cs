@@ -1,4 +1,5 @@
 using ControlService.Api.HostedServices;
+using ControlService.Application.Messaging;
 using ControlService.Infrastructure;
 using ControlService.Infrastructure.Messaging;
 
@@ -26,6 +27,7 @@ builder.Services.AddOptions<RabbitMqOptions>()
 
 builder.Services.AddSingleton<RabbitMqConnection>();
 builder.Services.AddSingleton<RabbitMqTopology>();
+builder.Services.AddSingleton<ICommandPublisher, RabbitMqCommandPublisher>();
 
 builder.Services.AddHostedService<RabbitMqConnectionStartup>();
 
