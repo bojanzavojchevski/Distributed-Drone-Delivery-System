@@ -5,19 +5,26 @@ namespace ControlService.Api.HostedServices;
 public sealed class RabbitMqConnectionStartup : IHostedService
 {
     private readonly RabbitMqConnection _connection;
+    private readonly RabbitMqTopology _topology;
 
     public RabbitMqConnectionStartup(
-        RabbitMqConnection connection)
+        RabbitMqConnection connection,
+        RabbitMqTopology topology)
     {
         _connection = connection;
+        _topology = topology;
     }
 
-    public Task StartAsync(CancellationToken cancellationToken)
+    public async Task StartAsync(
+        CancellationToken cancellationToken)
     {
-        return _connection.ConnectAsync(cancellationToken);
+        await _connection.ConnectAsync(cancellationToken);
+
+        await _topology.InitializeAsync(cancellationToken);
     }
 
-    public Task StopAsync(CancellationToken cancellationToken)
+    public Task StopAsync(
+        CancellationToken cancellationToken)
     {
         return Task.CompletedTask;
     }

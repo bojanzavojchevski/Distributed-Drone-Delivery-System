@@ -25,6 +25,7 @@ builder.Services.AddOptions<RabbitMqOptions>()
     .ValidateOnStart();
 
 builder.Services.AddSingleton<RabbitMqConnection>();
+builder.Services.AddSingleton<RabbitMqTopology>();
 
 builder.Services.AddHostedService<RabbitMqConnectionStartup>();
 
